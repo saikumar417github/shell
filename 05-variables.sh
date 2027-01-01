@@ -4,4 +4,4 @@ echo "Enter username:"
 
 read USER
 
-echo $USER
+echo "Given user is: $USER"
